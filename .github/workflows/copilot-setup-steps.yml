@@ -49,7 +49,7 @@ jobs:
 
       # ── Install gh-aw MCP server extension (awesome-copilot base) ───────────
       - name: Install gh-aw extension
-        uses: github/gh-aw/actions/setup-cli@32b3a711a9ee97d38e3989c90af0385aff0066a7 # v0.57.2
+        uses: github/gh-aw/actions/setup-cli@f990bbb7eb83981a203d4b5eccdc24f677e950c7 # v0.77.5
         with:
           version: v0.57.2
 
